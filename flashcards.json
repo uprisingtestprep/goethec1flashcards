@@ -1,0 +1,2502 @@
+[
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist die Hauptaussage eines Textes?",
+    "back": "Der zentrale Gedanke, den der Autor vermitteln will; sie lässt sich meist in einem Satz zusammenfassen."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist eine These?",
+    "back": "Eine Behauptung, die der Autor aufstellt und im Text begründen will."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Woran erkennt man die These im Text?",
+    "back": "Oft steht sie am Anfang oder Ende und wird durch Argumente und Beispiele gestützt."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was leistet ein Argument?",
+    "back": "Es begründet oder stützt eine These durch Fakten, Beispiele oder logische Schlüsse."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist ein Gegenargument?",
+    "back": "Ein Einwand, den ein Autor nennt, um ihn zu entkräften oder zu berücksichtigen."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Wozu dient der erste Absatz in vielen Zeitungsartikeln?",
+    "back": "Er führt in das Thema ein, weckt Interesse und nennt oft schon die Kernfrage."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was bedeutet Globalverstehen beim Lesen?",
+    "back": "Das Erfassen von Thema, Hauptaussage und Aufbau, ohne jedes Detail zu verstehen."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist ein Absatz?",
+    "back": "Ein inhaltlicher Abschnitt, der einen Gedanken behandelt und optisch durch Zeilenumbruch abgesetzt ist."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Welche Funktion hat der Schlussabsatz oft?",
+    "back": "Er fasst zusammen, zieht ein Fazit oder gibt einen Ausblick."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist ein Kommentar im journalistischen Sinn?",
+    "back": "Ein meinungsäußernder Text, der ein Ereignis bewertet und die Haltung des Autors zeigt."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Wie unterscheidet sich eine Nachricht von einem Kommentar?",
+    "back": "Die Nachricht informiert sachlich, der Kommentar bewertet und argumentiert."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist eine Zusammenfassung?",
+    "back": "Eine kurze, sachliche Wiedergabe der wichtigsten Inhalte in eigenen Worten."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Wie verhält sich eine Überschrift zur Hauptaussage?",
+    "back": "Sie benennt das Thema oder die Kernaussage knapp und passt zum Inhalt des ganzen Textes."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was bedeutet ‚Textaufbau‘?",
+    "back": "Die Gliederung eines Textes in Einleitung, Hauptteil und Schluss mit logisch geordneten Abschnitten."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist ein Schlüsselwort?",
+    "back": "Ein Wort, das für das Thema oder die Argumentation eines Textes besonders wichtig ist."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was bedeutet ‚zwischen den Zeilen lesen‘?",
+    "back": "Nicht ausdrücklich Gesagtes aus Ton und Zusammenhang erschließen."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist ein Fazit?",
+    "back": "Das Ergebnis oder die Schlussfolgerung am Ende einer Überlegung."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist ein Beispiel im Text?",
+    "back": "Ein konkreter Fall, der eine allgemeine Aussage veranschaulicht."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Wozu dienen Zitate in einem Fachtext?",
+    "back": "Sie belegen eine Aussage oder zeigen die Position einer anderen Person."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was kennzeichnet eine Rezension?",
+    "back": "Sie beschreibt und bewertet ein Werk, etwa ein Buch, einen Film oder eine Ausstellung."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist ein Leitartikel?",
+    "back": "Ein meinungsbildender Hauptkommentar einer Zeitung zu einem aktuellen Thema."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist ein Essay?",
+    "back": "Ein gedanklich freier, argumentierender Text, der ein Thema aus persönlicher Sicht erörtert."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist der Unterschied zwischen Thema und Hauptaussage?",
+    "back": "Das Thema nennt den Gegenstand, die Hauptaussage das, was der Text über ihn behauptet."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was bedeutet ‚relativieren‘?",
+    "back": "Eine Aussage einschränken oder abschwächen, indem man Gegebenheiten berücksichtigt."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist ein Einwand?",
+    "back": "Ein Argument gegen eine Behauptung oder Position."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was bedeutet ‚entkräften‘?",
+    "back": "Ein Argument durch Gegenbeweise oder Gegenargumente schwächen oder widerlegen."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Worauf achtet man bei der Aufgabe ‚Welche Überschrift passt‘?",
+    "back": "Die Überschrift muss den Kerninhalt treffen und darf nicht nur einen Nebenaspekt aufgreifen."
+  },
+  {
+    "domain": "lesen_hauptaussage",
+    "front": "Was ist ein Absatzthema?",
+    "back": "Der Gedanke, den ein einzelner Absatz behandelt, oft im ersten Satz genannt."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was bedeutet „Der Autor räumt ein …“?",
+    "back": "Der Autor gibt etwas zu oder erkennt eine Einschränkung an."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was bedeutet „sich bedeckt halten“?",
+    "back": "Sich nicht festlegen und keine klare Aussage machen."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Wie erkennt man in einem Lesetext eine Korrektur eines ersten Eindrucks?",
+    "back": "An Signalen wie „man könnte meinen … tatsächlich“ oder „nicht …, sondern …“."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was drückt „zwar … aber“ in einem Text aus?",
+    "back": "Eine Einräumung: Zuerst wird etwas zugestanden, dann folgt der Gegensatz."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was bedeutet „bereinigt um die Inflation“?",
+    "back": "Der Wert wird ohne den Einfluss der allgemeinen Preissteigerung betrachtet (real)."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Wie unterscheidet man eine Detailfrage von einer Schlussfolgerungsfrage?",
+    "back": "Details stehen im Text; Schlussfolgerungen muss man aus mehreren Hinweisen ableiten."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was bedeutet „ohne Rückfrage“?",
+    "back": "Ohne dass jemand vorher nachfragt oder um Klärung bittet."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was bedeutet „sofern“ in einem Nebensatz?",
+    "back": "Eine Bedingung: nur wenn die genannte Voraussetzung erfüllt ist."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Wie berechnet man einen prozentualen Rückgang?",
+    "back": "Differenz geteilt durch den Ausgangswert, mal 100."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was ist ein Indiz für eine Einschränkung im Text?",
+    "back": "Wörter wie „wenngleich“, „allerdings“, „nur bedingt“ oder „in der Regel“."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was heißt „etwas vertagen“?",
+    "back": "Eine Entscheidung auf später verschieben, ohne sie zu treffen."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was bedeutet „Seitenhieb“?",
+    "back": "Eine beiläufige spitze Bemerkung gegen jemanden."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Wie geht man mit unbekannten Wörtern im Lesetext vor?",
+    "back": "Aus dem Kontext, Wortbausteinen und Satzstruktur erschließen, nicht jedes Wort nachschlagen."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was bedeutet „Gegenstand der Debatte sein“?",
+    "back": "Umstritten sein und diskutiert werden."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Wofür steht „nicht allein … sondern auch“?",
+    "back": "Es wird ein weiterer Faktor oder Aspekt hinzugefügt."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was ist der Unterschied zwischen „Vorsatz“ und „Fahrlässigkeit“?",
+    "back": "Vorsatz ist absichtliches Handeln, Fahrlässigkeit ein Mangel an gebotener Sorgfalt."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was bedeutet „Stichprobe“?",
+    "back": "Eine kleine Auswahl, an der man eine größere Gesamtheit untersucht."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Woran erkennt man indirekte Rede in Texten?",
+    "back": "Am Konjunktiv I und Signalverben wie „betont“, „behauptet“, „räumt ein“."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was ist der Unterschied zwischen „um das Doppelte steigen“ und „auf das Doppelte steigen“?",
+    "back": "„Auf das Doppelte“ meint den zweifachen Endwert; „um das Doppelte“ wird oft als Anstieg auf das Dreifache verstanden, deshalb genau lesen."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was bedeutet „Eigenanteil“?",
+    "back": "Der Betrag, den man selbst zu einer geförderten Summe beisteuert."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was heißt „eine These aufstellen“?",
+    "back": "Eine Behauptung formulieren, die man begründen will."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was zeigt „je … desto“?",
+    "back": "Eine proportionale Beziehung zwischen zwei Entwicklungen."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Wofür steht „dem Vorwurf entgegentreten“?",
+    "back": "Eine Anschuldigung zurückweisen."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was bedeutet „Gutachten“?",
+    "back": "Eine fachliche Bewertung durch eine sachverständige Person."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was kennzeichnet eine „nüchterne“ Darstellung?",
+    "back": "Sachlich, ohne Gefühle oder Übertreibung."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was heißt „etwas in Kauf nehmen“?",
+    "back": "Einen Nachteil akzeptieren, um ein Ziel zu erreichen."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Wie liest man effizient eine Zahlenangabe im Text?",
+    "back": "Auf Einheit, Bezugsgröße und Zeitraum achten."
+  },
+  {
+    "domain": "lesen_detail",
+    "front": "Was bedeutet „im Plenum“?",
+    "back": "Vor der gesamten Versammlung oder Gruppe."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was ist Ironie in einem Lesetext?",
+    "back": "Der Autor meint das Gegenteil des Gesagten und lässt das durch Ton oder Kontext erkennen. Beispiel: „Eine wahrhaft zügige Lösung“ nach drei Jahren Verzögerung."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Woran erkennt man Sarkasmus?",
+    "back": "An bitterem, verletzendem Spott. Er ist schärfer als Ironie und richtet sich meist gegen eine Person oder Sache."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was ist ein Euphemismus?",
+    "back": "Eine beschönigende Umschreibung für etwas Unangenehmes, zum Beispiel „Anlaufschwierigkeiten“ statt „Ausfall“. Autoren setzen ihn ein oder entlarven ihn."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was bedeutet Polemik?",
+    "back": "Ein scharfer, oft ungerechter Angriff auf eine Position oder Person. Er will weniger überzeugen als herabsetzen."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Wozu dient eine rhetorische Frage?",
+    "back": "Sie verlangt keine Antwort. Sie betont eine Aussage oder stellt etwas in Zweifel, etwa „Wer glaubt das noch?“."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Wie erkennt man ein Zugeständnis im Text?",
+    "back": "An Wendungen wie „Es mag sein, dass ...“, „zwar“ oder „gewiss“. Danach folgt meist ein „aber“ oder „doch“ mit der eigentlichen Position."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Welche Rolle spielt der Konjunktiv I im Zeitungstext?",
+    "back": "Er kennzeichnet fremde Rede („er sei“) und signalisiert Abstand des Autors zur Aussage. Der Autor übernimmt sie nicht als eigene."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was signalisiert das Wort „angeblich“?",
+    "back": "Der Autor distanziert sich von einer Behauptung, die er nicht geprüft hat oder bezweifelt. Sie gilt als unbewiesen."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was drückt „keineswegs“ aus?",
+    "back": "Eine starke Verneinung: überhaupt nicht, in keiner Weise. Es verstärkt eine ablehnende Haltung."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Welche Bedeutung hat „freilich“ in einem Kommentar?",
+    "back": "Meist „allerdings“ oder „natürlich“. Es leitet eine Einschränkung ein, nicht eine Betonung von Freiheit."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was ist eine Anapher und wozu wird sie genutzt?",
+    "back": "Die Wiederholung desselben Wortes am Satzanfang, etwa „Schon wieder ... schon wieder ...“. Sie unterstreicht Nachdruck oder Überdruss."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was ist ein Understatement?",
+    "back": "Eine bewusste Untertreibung, zum Beispiel „nicht ganz billig“ für sehr teuer. Sie kann Ironie oder Höflichkeit ausdrücken."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was ist eine Hyperbel?",
+    "back": "Eine starke Übertreibung wie „Millionen Mal gesagt“. Sie hebt Gefühle oder Kritik hervor."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Worin unterscheidet sich ein Kommentar von einem Bericht?",
+    "back": "Ein Bericht informiert sachlich, ein Kommentar bewertet und vertritt eine Meinung. Der Kommentar nutzt oft rhetorische Mittel."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was kennzeichnet eine Glosse?",
+    "back": "Eine kurze, pointierte, oft ironische Meinungsäußerung zu einem aktuellen Thema. Sie spielt mit Sprache und überspitzt."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Welche Funktion hat eine Rezension?",
+    "back": "Sie beschreibt und bewertet ein Werk wie ein Buch oder einen Film. Sie enthält Urteil und Begründung."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Welche Funktion hat ein Beispiel im Argumentationstext?",
+    "back": "Es macht eine These anschaulich und belegt sie an einem konkreten Fall. Es ersetzt aber keinen allgemeinen Beweis."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Wie ist ein Argumentationstext typischerweise aufgebaut?",
+    "back": "These, Argumente mit Belegen oder Beispielen, mögliche Gegenposition, Fazit. Die Funktion jedes Absatzes sollte man erkennen."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Welche Funktion hat ein Zitat in einem Text?",
+    "back": "Es belegt eine Aussage, stellt eine fremde Position vor oder dient als Zielscheibe der Kritik. Der Kontext zeigt, welche Rolle es hat."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Woran erkennt man wertende Adjektive und warum sind sie wichtig?",
+    "back": "Wörter wie „fragwürdig“ oder „bemerkenswert“ zeigen die Haltung des Autors. Sie helfen, Tonfall und Position zu bestimmen."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Welche Signalwörter leiten eine Einschränkung ein?",
+    "back": "Zum Beispiel „allerdings“, „jedoch“, „indes“, „dennoch“ und „dagegen“. Sie markieren einen Gegensatz zum Vorigen."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was ist der Unterschied zwischen Meinung und Tatsache im Text?",
+    "back": "Tatsachen sind überprüfbar, Meinungen sind Einschätzungen. Wertende Wörter und „meiner Ansicht nach“ deuten auf Meinung."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was bedeutet „Distanz des Autors“?",
+    "back": "Der Autor übernimmt eine Aussage nicht als eigene. Hinweise sind Konjunktiv I, „angeblich“, „heißt es“ oder Anführungszeichen."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was ist Litotes?",
+    "back": "Eine Verneinung des Gegenteils, um etwas zu betonen, etwa „nicht schlecht“ für „gut“. Sie klingt zurückhaltend."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was bedeutet es, wenn ein Text „resignierend“ klingt?",
+    "back": "Der Autor hat die Hoffnung auf Veränderung aufgegeben. Typisch sind Wendungen wie „am Ende ändert sich ohnehin nichts“."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Wie bestimmt man den Ton eines Textes?",
+    "back": "Man achtet auf Wortwahl, Satzbau, Stilmittel und Satzzeichen. Daraus ergibt sich etwa sachlich, spöttisch, empört oder resigniert."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was zeigt ein Fragesatz am Absatzende oft?",
+    "back": "Er kann ein Thema öffnen, eine Kritik zuspitzen oder zum Weiterdenken anregen. Man prüft, ob er rhetorisch gemeint ist."
+  },
+  {
+    "domain": "lesen_haltung",
+    "front": "Was verrät eine Formulierung wie „Man sollte meinen ...“?",
+    "back": "Sie nennt eine Erwartung, die der Text anschließend relativiert oder widerlegt. Der Gegensatz folgt meist mit „Doch“ oder „jedoch“."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was ist Textkohärenz?",
+    "back": "Der inhaltlich-logische Zusammenhang eines Textes: Die Sätze bauen sinnvoll aufeinander auf, auch ohne sichtbare sprachliche Verknüpfung."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was ist Kohäsion im Unterschied zur Kohärenz?",
+    "back": "Kohäsion ist die sprachliche Verknüpfung an der Textoberfläche (Pronomen, Konnektoren, Wiederaufnahme). Kohärenz ist der inhaltliche Sinnzusammenhang."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was ist eine Anapher im Sinne der Textlinguistik?",
+    "back": "Ein Rückverweis auf bereits Genanntes, zum Beispiel „sie“ oder „dieser“ für ein zuvor erwähntes Nomen."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was ist eine Katapher (Kataphora)?",
+    "back": "Ein Vorverweis, der auf etwas Folgendes zeigt, zum Beispiel „Folgendes steht fest: …“."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Wozu dienen Pronominaladverbien wie „dabei“, „dafür“, „darüber“?",
+    "back": "Sie greifen einen ganzen Sachverhalt oder eine Aussage auf und verknüpfen so Sätze miteinander."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Welche Lesestrategie hilft bei der Aufgabe „Sätze in Lücken einsetzen“?",
+    "back": "Zuerst Signalwörter vor und nach der Lücke markieren (Pronomen, Konnektoren, Artikel) und prüfen, welcher Satz sie logisch bedient."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Woran erkennt man oft den ersten Satz eines Textabschnitts?",
+    "back": "An Wörtern ohne Rückbezug, etwa einem Artikel mit Nomen, das neu eingeführt wird, und an Fehlen von „deshalb“, „dagegen“ oder Pronomen."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Welche Funktion haben Konnektoren wie „dennoch“ und „trotzdem“?",
+    "back": "Sie drücken einen Gegensatz (Konzession) zum vorher Gesagten aus."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was zeigt „folglich“ am Satzanfang an?",
+    "back": "Eine Folgerung aus dem Vorhergehenden."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was bedeutet „mit anderen Worten“ im Text?",
+    "back": "Der Gedanke wird umformuliert oder verständlicher wiederholt."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Wie erkennt man, dass ein Satz nicht in einen Absatz passt?",
+    "back": "Er behandelt ein anderes Thema und lässt sich nicht mit den Nachbarsätzen verknüpfen."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was ist die Thema-Rhema-Gliederung?",
+    "back": "Das Thema ist die bekannte Information, das Rhema die neue. Das Rhema wird häufig im Folgesatz zum neuen Thema."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was ist eine Wiederaufnahme durch Oberbegriff?",
+    "back": "Ein Wort wird durch ein allgemeineres ersetzt, zum Beispiel „der Kauf“ durch „das Geschäft“."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Wie können Synonyme zur Kohärenz beitragen?",
+    "back": "Sie vermeiden Wiederholung und halten das Thema über mehrere Sätze erkennbar."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Welche Signalwörter deuten auf eine Aufzählung im Text hin?",
+    "back": "Zunächst, außerdem, darüber hinaus, ferner, schließlich."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was bedeutet „zwar … aber“ im Text?",
+    "back": "Zunächst wird etwas zugestanden, dann folgt die eigentliche Position als Gegengewicht."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Wozu dient ein Überleitungssatz zwischen Absätzen?",
+    "back": "Er verbindet zwei Abschnitte, indem er auf den vorigen zurückblickt und auf den nächsten vorausweist."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Welche Funktion hat ein Beispielsatz im Absatz?",
+    "back": "Er veranschaulicht eine vorher aufgestellte These."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Woran erkennt man einen Schlusssatz?",
+    "back": "Er bündelt die Argumente oder zieht eine Folgerung, oft mit „insgesamt“, „daher“, „abschließend“."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was bedeutet das Demonstrativpronomen „dieser“ am Satzanfang?",
+    "back": "Es verweist auf das zuletzt genannte Nomen und stellt eine enge Verbindung her."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Welcher Fehler entsteht oft bei „sie“ und „er“ im Text?",
+    "back": "Der Bezug ist mehrdeutig, wenn zwei mögliche Bezugswörter gleichen Genus im Satz stehen."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Wie prüft man bei einer Reihenfolge-Aufgabe die richtige Folge?",
+    "back": "Man sucht den Satz ohne Rückbezug als Anfang und ordnet dann Pronomen, Konnektoren und Zeitangaben logisch."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Welche Rolle spielen bestimmter und unbestimmter Artikel für die Kohärenz?",
+    "back": "Der unbestimmte Artikel führt Neues ein („ein Projekt“), der bestimmte greift Bekanntes wieder auf („das Projekt“). So erkennt man, was im Text schon genannt wurde."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was signalisieren „einerseits … andererseits“?",
+    "back": "Eine Gegenüberstellung zweier Gesichtspunkte."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Welche Funktion hat „nämlich“ im Satz?",
+    "back": "Es leitet eine Begründung oder Erklärung des zuvor Gesagten ein."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Warum sind Zeitangaben wie „zuvor“ oder „anschließend“ wichtig für die Ordnung?",
+    "back": "Sie zeigen die zeitliche Reihenfolge und helfen, Sätze richtig zu platzieren."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Wie unterscheidet man Ursache und Folge im Text?",
+    "back": "Eine Ursache wird mit „weil“, „da“ oder „denn“ eingeleitet, eine Folge mit „deshalb“, „daher“ oder „folglich“."
+  },
+  {
+    "domain": "lesen_kohaerenz",
+    "front": "Was ist ein roter Faden?",
+    "back": "Ein durchgehendes Thema oder eine Argumentationslinie, die den Text zusammenhält."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was bedeutet Globalverstehen beim Hören?",
+    "back": "Die Hauptaussage und den Zweck eines Textes erfassen, ohne jedes Detail zu verstehen."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Welche Texttypen kommen im Hörverstehen auf C1 typischerweise vor?",
+    "back": "Vorträge, Interviews, Diskussionen, Radiobeiträge und Alltagsgespräche mit authentischem Sprechtempo."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Wie nutzt man die Lesezeit vor dem Hören am besten?",
+    "back": "Fragen und Optionen überfliegen, Schlüsselwörter markieren und Erwartungen zum Thema bilden."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Warum ist Lösungsabgleich mit dem Transkript hilfreich?",
+    "back": "Er zeigt, welche Signale (Umformulierungen, Negationen, Betonung) zur richtigen Antwort führen."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was ist ein Distraktor?",
+    "back": "Eine falsche Antwortoption, die ein Wort aus dem Text nennt, aber inhaltlich nicht stimmt."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Woran erkennt man Meinung im Gesprochenen?",
+    "back": "An Wendungen wie «meiner Ansicht nach», «ich bin überzeugt» und an Modalpartikeln oder Betonung."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Wozu dienen Notizen beim Hören?",
+    "back": "Sie halten Schlüsselinformationen, Zahlen und Namen kurz fest, damit man sie beim Beantworten wiederfindet."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was ist die Textsorte «Interview»?",
+    "back": "Ein Gespräch, in dem eine Person Fragen stellt und eine andere Auskunft gibt, meist zu einem Thema."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was bedeutet Transkriptstil?",
+    "back": "Gesprochene Sprache wird als geschriebener Text wiedergegeben, mit Pausen, Wiederholungen oder Satzabbrüchen."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Warum sollte man bei Negationen besonders aufpassen?",
+    "back": "Eine verneinte Aussage («nicht grundsätzlich») kann die gegenteilige Bedeutung der Option erzeugen."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was verrät «dennoch» oder «allerdings» im Gespräch?",
+    "back": "Einen Kontrast: Auf eine Einschränkung folgt oft die eigentliche Hauptaussage."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was ist ein Sprechakt Empfehlung?",
+    "back": "Eine sprachliche Handlung, mit der jemand einen Rat oder Vorschlag gibt, etwa «ich würde raten …»."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Wie unterscheidet sich Hauptaussage von Detail?",
+    "back": "Die Hauptaussage fasst den ganzen Text zusammen, Details betreffen einzelne Zahlen, Orte oder Gründe."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Wie erkennt man ironische Äußerungen im Hörtext?",
+    "back": "An übertriebenen Formulierungen, ungewöhnlicher Betonung und einem Widerspruch zwischen Wortlaut und Situation."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was bedeutet Umformulierung (Paraphrase)?",
+    "back": "Dieselbe Information mit anderen Wörtern ausdrücken; richtige Optionen paraphrasieren oft den Text."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Welche Rolle spielt die Sprecherabsicht?",
+    "back": "Sie zeigt, wozu jemand spricht, etwa informieren, überzeugen, warnen oder um etwas bitten."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was ist eine Durchsage?",
+    "back": "Eine kurze öffentliche Mitteilung mit praktischen Informationen, etwa an Bahnhöfen oder in Geschäften."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was ist ein Radiobeitrag?",
+    "back": "Ein kurzer Medienbeitrag mit Informationen oder Kommentar, oft mit Zitaten und Zahlen."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Warum hilft das Vorhersagen von Inhalten?",
+    "back": "Es aktiviert Vorwissen und erleichtert das Verstehen, auch wenn einzelne Wörter fehlen."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was ist der Unterschied zwischen Detailverstehen und Selektivverstehen?",
+    "back": "Beim Detailverstehen werden genaue Informationen erfasst, beim Selektivverstehen nur die gesuchten Angaben."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Welche Funktion hat eine Einleitungsphrase im Vortrag?",
+    "back": "Sie nennt Thema und Ziel und erleichtert die Orientierung im folgenden Text."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was bedeutet Haltung des Sprechers?",
+    "back": "Seine Einstellung zum Thema, etwa zustimmend, skeptisch oder ablehnend."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Wie erkennt man Skepsis im Gespräch?",
+    "back": "An Wendungen wie «ich bezweifle», «auf dem Papier» oder «allerdings» mit Einschränkung."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Warum ist Zahlenverständnis im Hörtext wichtig?",
+    "back": "Zahlen und Datumsangaben werden gern abgefragt und mit ähnlichen Werten als Distraktor angeboten."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was ist ein Kommentar?",
+    "back": "Ein Text, in dem jemand ein Ereignis bewertet und seine Meinung mit Argumenten begründet."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was kennzeichnet eine Reportage?",
+    "back": "Sie schildert ein Thema anschaulich anhand von Orten, Personen und Beobachtungen."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Wie kann man bei einer verpassten Stelle reagieren?",
+    "back": "Nicht stehen bleiben, den Gesamtzusammenhang weiterverfolgen und die Frage am Ende mit Wahrscheinlichkeit beantworten."
+  },
+  {
+    "domain": "hoeren_globalverstehen",
+    "front": "Was bedeutet Gesprächsfunktion?",
+    "back": "Der kommunikative Zweck einer Äußerung, etwa Zustimmung, Einwand, Rückfrage oder Zusammenfassung."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Hören C1: Wie notiert man bei einem Vortrag effektiv?",
+    "back": "Stichwörter, Zahlen und Namen in Kurzform, mit Pfeilen und Abkürzungen für Zusammenhänge, nicht ganze Sätze."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Worauf achtet man bei Zahlenangaben im Hörtext besonders?",
+    "back": "Auf Einheit, Bezugsgröße und Korrekturen des Sprechers (zum Beispiel „nicht 14, sondern 15“). Die letzte genannte Zahl zählt."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Was bedeutet „Detailverstehen“ im Hörteil?",
+    "back": "Das gezielte Verstehen einzelner Informationen wie Zahlen, Orte, Gründe oder Bedingungen."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Welche Signalwörter kündigen eine Korrektur an?",
+    "back": "„sondern“, „eigentlich“, „besser gesagt“, „ich meine“, „wie ich bereits sagte, nicht …“"
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Warum sind Distraktoren im Hörverstehen tückisch?",
+    "back": "Sie nennen Informationen, die im Text vorkommen, aber nicht die gefragte Aussage ergeben, zum Beispiel eine Zahl aus einem anderen Zusammenhang."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Wie geht man mit unbekannten Wörtern im Hörtext um?",
+    "back": "Weiterhören, aus dem Kontext erschließen und nicht stehen bleiben, damit man den folgenden Satz nicht verpasst."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Wozu dienen die Lesezeiten vor dem Hören?",
+    "back": "Man liest Fragen und Optionen, markiert Schlüsselwörter und stellt sich auf mögliche Antworten ein."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Wie erkennt man Bedingungen im Hörtext?",
+    "back": "An „falls“, „sofern“, „wenn … nicht“, „nur wenn“ oder „vorausgesetzt“. Wichtig ist, welche Voraussetzung für welche Folge gilt."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Wie erkennt man im Hörtext einen Gegensatz?",
+    "back": "Durch Konnektoren wie „aber“, „jedoch“, „dagegen“, „trotzdem“ oder „im Gegensatz dazu“."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Wie viele Punkte braucht man zum Bestehen eines Moduls im Goethe-Zertifikat C1?",
+    "back": "60 von 100 Punkten (60 Prozent), jedes Modul wird einzeln bewertet."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Wie schreibt man Zeitangaben in Notizen?",
+    "back": "Knapp mit Ziffern und Abkürzungen (zum Beispiel „Mi 10 h“), damit Wochentag und Uhrzeit sofort lesbar sind."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Was ist der Unterschied zwischen Global- und Detailverstehen?",
+    "back": "Global: Hauptgedanke und Gesamtsinn. Detail: einzelne Angaben und konkrete Informationen."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Wie geht man mit Prozentangaben im Hörtext um?",
+    "back": "Auf Bezugsgröße achten (wovon wie viel Prozent) und ggf. rechnen, etwa den Restanteil aus 100 minus Angegebenes."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Was bedeutet „implizit“ im Hörverstehen?",
+    "back": "Etwas wird nicht wörtlich gesagt, sondern muss aus Ton, Kontext oder Andeutung erschlossen werden."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Wie erkennt man Gründe im Hörtext?",
+    "back": "An Konnektoren wie „weil“, „da“, „denn“, „deshalb“, „aufgrund von“, „wegen“."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Welche Rolle spielt die Betonung des Sprechers?",
+    "back": "Betonung hebt Wichtiges hervor, zeigt Zweifel oder Ironie und hilft, die Haltung zu erkennen."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Warum hilft das Vorwissen zum Thema beim Hören?",
+    "back": "Man erwartet bestimmte Begriffe und Zusammenhänge und versteht Details schneller."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Wie geht man vor, wenn man eine Antwort verpasst hat?",
+    "back": "Nicht hängen bleiben, die Frage überspringen, weiterhören und gegebenenfalls beim zweiten Hören ergänzen, falls der Text wiederholt wird."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Was heißt „Zahlen und Fakten mitschreiben“?",
+    "back": "Nur wichtige, prüfbare Angaben wie Daten, Beträge, Mengen und Namen notieren."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Was ist ein Transkript?",
+    "back": "Der schriftliche Wortlaut eines gesprochenen Textes, zum Beispiel einer Durchsage oder eines Vortrags."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Wie reagiert man auf mehrere ähnliche Zahlen im Hörtext?",
+    "back": "Jede Zahl ihrem Bezug zuordnen (alt, neu, gesamt, Anteil) und die Frage genau lesen."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Welche Abkürzungen eignen sich für Notizen?",
+    "back": "Pfeile für Folgen, Pluszeichen für Zunahme, Gleichheitszeichen für Gleichsetzung, Kürzel wie „v.a.“ oder „z. B.“."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Was ist der Unterschied zwischen Richtig/Falsch- und Multiple-Choice-Aufgaben im Hören?",
+    "back": "Bei Richtig/Falsch entscheidet man über eine Aussage, bei Multiple Choice wählt man eine Option aus mehreren."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Warum sollte man Optionen nicht vorschnell ankreuzen?",
+    "back": "Weil der Sprecher oft zuerst eine Information nennt und sie später korrigiert oder relativiert."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Was bedeutet „Sprecherabsicht“?",
+    "back": "Das Ziel des Sprechers, zum Beispiel informieren, überzeugen, kritisieren oder warnen."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Wie erkennt man Ironie im Hörtext?",
+    "back": "Der Sinn der Worte steht im Widerspruch zu Tonfall oder Kontext."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Welche Strategie hilft bei langen Hörtexten?",
+    "back": "Gliederung erkennen (Einleitung, Hauptteil, Schluss) und pro Abschnitt eine Stichwortzeile notieren."
+  },
+  {
+    "domain": "hoeren_detail",
+    "front": "Warum ist Konzentration auf die Frage wichtiger als auf den ganzen Text?",
+    "back": "Die Frage bestimmt, welche Information relevant ist, alles Übrige ist nur Hintergrund."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Woran erkennt man Ironie in einem Hörtext?",
+    "back": "Am Widerspruch zwischen wörtlicher Aussage und Zusammenhang oder Tonfall, z. B. „Na, das ist ja ein toller Rat“ nach einer enttäuschenden Antwort."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was zeigt die Wendung „Ich nehme Ihre Bedenken ernst, aber ...“?",
+    "back": "Verständnis für den Einwand, verbunden mit einer unveränderten Entscheidung nach dem „aber“."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Welche Funktion hat „allerdings“ in einem Hörtext?",
+    "back": "Es schränkt eine vorherige Aussage ein und leitet einen Einwand oder eine Relativierung ein."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was bedeutet „sich nicht festlegen“ bei einer Sprecherposition?",
+    "back": "Der Sprecher gibt mehrere Sichtweisen wieder und bezieht keine eindeutige Position."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Woran erkennt man eine Beschwerde im Hörtext?",
+    "back": "An Verweisen auf ein gebrochenes Versprechen oder Problem sowie an der Forderung nach einer Lösung oder Konsequenz."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was bedeutet „halbherzige Zustimmung“?",
+    "back": "Der Sprecher stimmt zwar zu, zeigt aber durch Wendungen wie „meinetwegen“ oder „nicht begeistert“ Zurückhaltung."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Welche Absicht steckt hinter „Ich will ja nichts sagen, aber ...“?",
+    "back": "Eine höfliche, indirekte Kritik oder Mahnung, die den Gesprächspartner nicht direkt angreifen soll."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Wie unterscheidet man Sprecherabsicht und Inhalt einer Aussage?",
+    "back": "Der Inhalt ist, was gesagt wird; die Absicht ist, warum es gesagt wird (z. B. warnen, kritisieren, höflich bitten)."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was signalisiert „Das mag sein, aber ...“?",
+    "back": "Der Sprecher räumt etwas ein, hält aber an seiner eigenen Position fest oder bringt einen Gegenpunkt."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was ist ein Rückgriff auf Autorität im Hörtext?",
+    "back": "Der Verweis auf Studien oder Experten, um eine Behauptung zu stützen, z. B. „Wie eine Studie zeigt ...“."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Wie erkennt man eine Relativierung?",
+    "back": "An Wörtern wie „relativ“, „teilweise“, „allerdings“ oder „nicht unbedingt“, die eine Aussage abschwächen."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was bedeutet der Ausdruck „Das ist Ansichtssache“?",
+    "back": "Die Aussage ist subjektiv; es gibt keine objektiv richtige Antwort, und der Sprecher will sich nicht festlegen."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Woran erkennt man Bescheidenheit in einer Dankesrede?",
+    "back": "Der Sprecher schreibt den Erfolg anderen zu, z. B. dem Team, und stellt die eigene Leistung zurück."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was bedeutet „kritische Distanz“?",
+    "back": "Eine sachliche, nicht parteiische Haltung gegenüber einem Thema, ohne Werbung oder Voreingenommenheit."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was zeigt ein „aber“ nach einem Lob im Feedbackgespräch?",
+    "back": "Einen konkreten Verbesserungshinweis; das Lob bleibt gültig, wird aber um einen Kritikpunkt ergänzt."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was bedeutet es, wenn Sprecher B auf „A“ mit „Oder ...“ antwortet?",
+    "back": "B bietet eine Alternativdeutung an und stellt die Aussage von A infrage."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Welche Sprechabsicht hat „Wenn Sie mich fragen, ...“?",
+    "back": "Der Sprecher leitet eine persönliche Meinung ein und macht deutlich, dass es seine Sicht ist."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was bedeutet ein „vorläufiges Ergebnis“?",
+    "back": "Das Ergebnis ist nicht endgültig und kann sich durch weitere Daten oder Überprüfung ändern."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Wie erkennt man Skepsis in einem Beitrag?",
+    "back": "An Formulierungen wie „bezweifeln“, „ob das stimmt, ist fraglich“ oder „bislang keine Belege“."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was bedeutet „Das steht auf einem anderen Blatt“?",
+    "back": "Das Gesagte ist ein anderes, getrenntes Thema und beeinflusst die eigentliche Frage nicht."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was ist eine rhetorische Frage?",
+    "back": "Eine Frage, auf die keine Antwort erwartet wird, weil sie nur eine Aussage unterstreicht, z. B. „Wer will das schon?“."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Welche Haltung zeigt „Ich bleibe bei meiner Meinung“?",
+    "back": "Der Sprecher ändert seine Position trotz der Gegenargumente nicht, auch wenn er sie anhört."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Wie wirkt die Wendung „Das ist nicht schlecht“ im Deutschen häufig?",
+    "back": "Als zurückhaltendes bis mittleres Lob, nicht als große Begeisterung."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was ist eine Einschränkung durch „zwar ... aber“?",
+    "back": "„Zwar“ räumt etwas ein, „aber“ nennt die Gegenseite, die für den Sprecher wichtiger ist."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was bedeutet „indirekte Aufforderung“?",
+    "back": "Eine Bitte, die als Feststellung oder Frage formuliert wird, z. B. „Es ist hier etwas stickig.“."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Woran erkennt man eine Drohung im Telefongespräch?",
+    "back": "An einer Bedingung mit Konsequenz, z. B. „Wenn sich bis morgen nichts tut, schalte ich einen Anwalt ein.“."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was bedeutet „etwas relativ sehen“?",
+    "back": "Man betrachtet es nicht absolut, sondern abhängig von Umständen oder Vergleichspunkten."
+  },
+  {
+    "domain": "hoeren_meinung",
+    "front": "Was ist der Unterschied zwischen Meinung und Tatsache im Hörtext?",
+    "back": "Eine Tatsache ist überprüfbar; eine Meinung ist eine persönliche Bewertung, oft mit Wörtern wie „meiner Ansicht nach“."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Aufbau Forumsbeitrag",
+    "back": "Einleitung mit Themenbezug, Hauptteil mit Argumenten und Beispielen, Schluss mit Fazit oder Appell."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Meinung einleiten (Redemittel)",
+    "back": "Meines Erachtens, aus meiner Sicht, ich bin der Auffassung, dass ..., ich halte es für ..."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Zustimmung ausdrücken",
+    "back": "Da stimme ich Ihnen zu, das sehe ich genauso, dem kann ich mich anschließen."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Teilzustimmung ausdrücken",
+    "back": "Im Grunde ja, allerdings ...; einerseits richtig, andererseits muss man bedenken, dass ..."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Widerspruch höflich äußern",
+    "back": "Diese Einschätzung kann ich nicht teilen; ich sehe das anders, denn ..."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Zugeständnis machen",
+    "back": "Zugegeben, ...; es mag sein, dass ..., dennoch ..."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Gegenargument einführen",
+    "back": "Kritiker wenden ein, dass ...; dem lässt sich entgegnen, dass ..."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Beispiel einleiten",
+    "back": "Zum Beispiel, beispielsweise, so zum Beispiel, ein Beispiel dafür ist ..."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Fazit einleiten",
+    "back": "Zusammenfassend lässt sich sagen, insgesamt, abschließend, alles in allem ..."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Appell formulieren",
+    "back": "Ich würde mich freuen, wenn ...; es wäre wünschenswert, dass ...; man sollte ..."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Bezug auf Artikel im Leserbrief",
+    "back": "Zu Ihrem Artikel vom ... möchte ich Stellung nehmen; mit Interesse habe ich ... gelesen."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Anrede im Leserbrief",
+    "back": "Sehr geehrte Damen und Herren, oder Sehr geehrte Redaktion; Schluss: Mit freundlichen Grüßen."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Anrede im lockeren Forum",
+    "back": "Hallo zusammen, Hallo Anna; Du oder Sie je nach Gruppe, einheitlich im Text."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Kriterien der Schreibbewertung C1",
+    "back": "Erfüllung der Aufgabe, Kohärenz, Wortschatz und Strukturen."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Was heißt Aufgabenerfüllung?",
+    "back": "Alle Inhaltspunkte behandeln, Textsorte, Adressat und Register treffen."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Was heißt Kohärenz?",
+    "back": "Logischer Zusammenhang durch Gliederung, Konnektoren und Verweise."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Typische Verwechslung dass und das",
+    "back": "dass leitet Nebensätze ein, das ist Artikel oder Pronomen (ersetzbar durch welches)."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Verbstellung im dass-Satz",
+    "back": "Das konjugierte Verb steht am Ende des Nebensatzes."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Wie plant man 75 Minuten Schreibzeit?",
+    "back": "Zwei Aufgaben getrennt planen, kurze Gliederung, Zeit für Korrektur lassen."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Fehler beim Korrekturlesen prüfen",
+    "back": "Verbstellung, Endungen, dass/das, Groß- und Kleinschreibung, Zeichensetzung."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Wortschatz variieren",
+    "back": "Synonyme, Pronomen und Oberbegriffe nutzen, Wiederholungen vermeiden."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Sachlichkeit wahren",
+    "back": "Keine Pauschalisierungen und Beleidigungen; vorsichtig formulieren mit scheint, offenbar, vermutlich."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Daten beschreiben",
+    "back": "Anstieg, Rückgang, Anteil: Der Anteil stieg von X auf Y Prozent."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Rhetorische Frage",
+    "back": "Eine Frage ohne erwartete Antwort, die zum Nachdenken anregt; sparsam einsetzen."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Überleitung zum nächsten Gedanken",
+    "back": "Ein weiterer Aspekt ist ..., darüber hinaus, hinzu kommt, außerdem."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Einschränkung formulieren",
+    "back": "Allerdings, jedoch, dies gilt nur, solange ..., sofern ..."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Wenn ein Wort fehlt",
+    "back": "Umschreiben oder ein Synonym nutzen, nichts erfinden und nicht in die Muttersprache wechseln."
+  },
+  {
+    "domain": "schreiben_forum",
+    "front": "Mindestwortzahl beachten",
+    "back": "Die Wortzahl der Aufgabe ist Orientierung: Alle Inhaltspunkte behandeln, nicht durch Wiederholungen füllen."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Welche Anrede nutzt man bei unbekanntem Empfänger?",
+    "back": "„Sehr geehrte Damen und Herren,“"
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Welche Grußformel ist im formellen Brief Standard?",
+    "back": "„Mit freundlichen Grüßen“"
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Was gehört in die Betreffzeile?",
+    "back": "Der Gegenstand des Briefs in Stichworten, etwa mit Datum oder Nummer."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Wie ist der Beschwerdebrief üblicherweise aufgebaut?",
+    "back": "Bezug, Schilderung des Mangels, Forderung mit Frist, Schlussformel."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Welches Register verlangt ein Brief an eine Behörde?",
+    "back": "Das formelle Register: Siezen, sachlicher Ton, vollständige Sätze."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Wozu dient der Konjunktiv II in Bitten?",
+    "back": "Er macht Bitten höflicher, zum Beispiel „Ich wäre dankbar, wenn …“."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Was bedeutet ‚Aufgabenerfüllung‘ im Schreiben?",
+    "back": "Alle geforderten Inhalte, Textsorte, Adressat und Umfang werden angemessen bearbeitet."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Was bedeutet ‚Kohärenz‘?",
+    "back": "Der logische und sprachliche Zusammenhang der Textteile."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Nenne eine Wendung für eine Frist im Brief.",
+    "back": "„Ich bitte um Rückmeldung bis zum …“"
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Wie kann man eine Konsequenz formulieren?",
+    "back": "„Sollte … nicht erfolgen, sehe ich mich gezwungen, …“"
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Wie fordert man höflich auf?",
+    "back": "„Ich bitte Sie, …“ oder „Ich wäre Ihnen dankbar, wenn …“."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Nenne zwei Wendungen für Unzufriedenheit.",
+    "back": "„Ich bin mit … nicht zufrieden.“ und „Ich muss leider beanstanden, dass …“."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Welche Anrede gilt bei Frau Dr. Meier?",
+    "back": "„Sehr geehrte Frau Dr. Meier,“"
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Was bedeutet ‚anbei‘ im Brief?",
+    "back": "Hinweis auf beigefügte Unterlagen."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Wie bittet man um eine Bestätigung?",
+    "back": "„Ich bitte Sie, mir den Erhalt schriftlich zu bestätigen.“"
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Was bedeutet ‚hiermit‘ im formellen Brief?",
+    "back": "Es leitet eine offizielle Handlung ein, etwa „Hiermit kündige ich …“."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Was ist ein Funktionsverbgefüge?",
+    "back": "Eine feste Verbindung aus Nomen und Verb, zum Beispiel „Kritik üben“, „zur Verfügung stellen“."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Wie lautet die höfliche Form von „Ich will einen Termin“?",
+    "back": "„Ich hätte gern einen Termin.“ oder „Ich würde gern einen Termin vereinbaren.“"
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Was ist Nominalstil?",
+    "back": "Ein Stil, der statt Verben Nomen und Präpositionen nutzt: „aufgrund der Verspätung“."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Welche Aufgabe hat der Schlusssatz im Brief?",
+    "back": "Er blickt nach vorn oder fordert zur Reaktion auf."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Warum vermeidet man Umgangssprache im formellen Brief?",
+    "back": "Sie senkt die Wirkung und wirkt unhöflich oder unprofessionell."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Welche Elemente nennt ein Absender im Brief?",
+    "back": "Name, Anschrift, gegebenenfalls Kontakt, und Ort mit Datum."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Was ist ein Leserbrief?",
+    "back": "Eine schriftliche Meinungsäußerung zu einem Zeitungsartikel."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Welche Funktion haben Konnektoren in einem Brief?",
+    "back": "Sie verbinden Sätze und Gedanken logisch, etwa „außerdem“, „dennoch“, „folglich“."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Nenne einen Konnektor für Gegensatz.",
+    "back": "„dennoch“, „jedoch“ oder „hingegen“."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Nenne einen Konnektor für Folge.",
+    "back": "„folglich“, „daher“ oder „deshalb“."
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Wie schließt man mit Dank am Ende?",
+    "back": "„Für Ihre Bemühungen bedanke ich mich im Voraus.“"
+  },
+  {
+    "domain": "schreiben_formell",
+    "front": "Wie lange dauert das Modul Schreiben laut aktuellen Angaben?",
+    "back": "75 Minuten (ältere Fassungen: 80 Minuten)."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie beginnt man eine C1-Präsentation?",
+    "back": "Mit Thema, Ziel und Gliederung, etwa „Ich möchte Ihnen heute … vorstellen“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie leitet man zum nächsten Punkt über?",
+    "back": "Mit „Nachdem ich … erläutert habe, komme ich nun zu …“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Welche Redemittel drücken eine eigene Meinung aus?",
+    "back": "„Meines Erachtens“, „Ich bin der Ansicht, dass“, „Aus meiner Sicht“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie schließt man eine Präsentation?",
+    "back": "Mit Zusammenfassung, Fazit und Dank: „Abschließend lässt sich festhalten …“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie führt man eine Grafik ein?",
+    "back": "Man nennt Thema und Haupttendenz: „Die Grafik zeigt, dass …“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Was tun bei einem vergessenen Wort?",
+    "back": "Umschreiben und ruhig weitersprechen."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Welche Redemittel drücken einen Gegensatz aus?",
+    "back": "„Einerseits … andererseits“, „jedoch“, „hingegen“, „im Gegensatz dazu“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie verweist man auf eine Quelle?",
+    "back": "„Laut einer Studie …“, „Wie … belegt“, „Nach Angaben von …“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie grenzt man ein Thema ein?",
+    "back": "„Ich beschränke mich auf …“, „Im Folgenden geht es um …“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie formuliert man eine vorsichtige Behauptung?",
+    "back": "Mit Konjunktiv II, „vermutlich“, „es ist davon auszugehen“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie leitet man ein Beispiel ein?",
+    "back": "„Als Beispiel möchte ich … anführen“, „beispielsweise“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie leitet man eine Schlussfolgerung ein?",
+    "back": "„Daraus ergibt sich“, „Folglich“, „Es lässt sich schließen, dass“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie wirken lange Pausen und Betonung?",
+    "back": "Gezielt eingesetzt gliedern sie den Vortrag und heben Wichtiges hervor."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Was ist ein Zwischenfazit?",
+    "back": "Eine kurze Bündelung nach einem Abschnitt, die Orientierung gibt."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie reagiert man auf eine Rückfrage?",
+    "back": "Kurz und sachlich antworten, dann zum Gedankengang zurückkehren."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie spricht man das Publikum an?",
+    "back": "Formell: „Sehr geehrte Damen und Herren“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Was gehört zur Bewertung des Sprechens?",
+    "back": "Typischerweise Erfüllung der Aufgabe, Interaktion, Wortschatz, Strukturen, Aussprache."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie leitet man eine Definition ein?",
+    "back": "„Unter X versteht man …“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie setzt man einen persönlichen Bezug?",
+    "back": "„Aus eigener Erfahrung …“, „In meinem Umfeld …“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie gliedert man eine Aufzählung?",
+    "back": "Mit „erstens, zweitens, drittens“ oder „zum einen … zum anderen“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie leitet man eine Gegenposition ein?",
+    "back": "„Kritiker wenden ein, dass …“, „Dem steht gegenüber, dass …“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Was bedeutet „Anders ausgedrückt“?",
+    "back": "Eine Präzisierung durch Umformulierung."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie rundet man große Zahlen?",
+    "back": "Sinnvoll runden: „knapp drei Millionen“, „rund 18 Prozent“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Welche Register passen zur Präsentation?",
+    "back": "Neutral bis gehoben, ohne Jugendsprache und Füllwörter."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie stellt man einen Zusammenhang her?",
+    "back": "„Dies hängt eng mit … zusammen“, „vor dem Hintergrund von“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie betont man Relevanz?",
+    "back": "„Das Thema gewinnt zunehmend an Bedeutung“, „angesichts von …“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie bindet man ein Handout ein?",
+    "back": "Gezielt darauf verweisen: „Die Details finden Sie in der Übersicht“."
+  },
+  {
+    "domain": "sprechen_praesentation",
+    "front": "Wie wirkt Ablesen auf die Bewertung?",
+    "back": "Es wirkt unfrei; Stichpunkte und freies Sprechen sind besser."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie leitet man höflich einen Widerspruch ein?",
+    "back": "Zum Beispiel mit „Da muss ich Ihnen leider widersprechen“ oder „Ich sehe das etwas anders“. Das hält die Diskussion sachlich."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Mit welchen Wendungen stimmt man auf C1-Niveau zu?",
+    "back": "„Da kann ich Ihnen nur beipflichten“, „Das sehe ich genauso“ oder „Ich teile Ihre Einschätzung“. Eine Ergänzung macht die Zustimmung lebendiger."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie drückt man teilweise Zustimmung aus?",
+    "back": "Mit „Im Großen und Ganzen stimme ich zu, aber ...“ oder „Das stimmt zum Teil“. Danach nennt man die Einschränkung."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie bittet man höflich um Wiederholung?",
+    "back": "Zum Beispiel „Würden Sie das bitte noch einmal erklären?“. Der Konjunktiv II macht die Bitte weicher."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Welche Funktion hat „Wenn ich Sie richtig verstehe, ...“?",
+    "back": "Sie sichert das Verständnis, indem man die Aussage des Partners paraphrasiert. Der Partner kann korrigieren."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie gewinnt man Zeit zum Nachdenken?",
+    "back": "Mit Wendungen wie „Das ist eine interessante Frage“ oder „Lassen Sie mich kurz überlegen“. So bleibt man im Gespräch."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie knüpft man an den Beitrag des Partners an?",
+    "back": "Mit „Daran anknüpfend ...“ oder „Sie haben vorhin erwähnt, dass ...“. Das zeigt Zuhören und sorgt für Zusammenhang."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie bringt man einen Gedanken zu Ende, wenn man unterbrochen wurde?",
+    "back": "Man bittet höflich: „Erlauben Sie mir bitte, kurz zu Ende zu führen.“ Anschließend geht man auf den Einwand ein."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie lenkt man das Gespräch höflich zum Thema zurück?",
+    "back": "Zum Beispiel mit „Darf ich noch einmal auf den ursprünglichen Punkt zurückkommen?“. Die Frageform wirkt höflich und nimmt den Partner mit."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie schwächt man eine Kritik höflich ab?",
+    "back": "Mit Konjunktiv und Abschwächern: „Mir scheint, dass das einige Schwächen haben könnte.“ Das wirkt weniger direkt."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie begründet man eine Meinung überzeugend?",
+    "back": "Man nennt die Position und stützt sie mit ein bis zwei Argumenten oder Beispielen. Verbindungen wie „denn“ oder „weil“ helfen."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie fasst man am Ende eine Diskussion zusammen?",
+    "back": "Zum Beispiel mit „Fassen wir zusammen: Wir sind uns einig, dass ..., offen bleibt ...“. So ordnet man Ergebnis und Differenz."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie bringt man einen Gegenvorschlag ein?",
+    "back": "Mit „Ein möglicher Kompromiss wäre ...“ oder „Wie wäre es, wenn ...“. Der Konjunktiv II klingt konstruktiv."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Was bedeutet „den Advocatus Diaboli spielen“?",
+    "back": "Bewusst eine Gegenposition einnehmen, um ein Argument zu prüfen. Es ist keine persönliche Ablehnung."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie fragt man höflich nach Belegen?",
+    "back": "Mit „Worauf stützen Sie diese Annahme?“ oder „Haben Sie dafür eine Quelle?“. Der Ton bleibt sachlich."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Welche Bewertungsbereiche sind im Sprechen C1 typisch?",
+    "back": "Typischerweise Erfüllung der Aufgabe, Interaktion, Wortschatz, Strukturen und Aussprache. Die Interaktion zeigt sich im Eingehen auf den Partner."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie weist man höflich auf eine Wiederholung hin?",
+    "back": "Mit „Diesen Punkt hatten wir bereits angesprochen. Vielleicht können wir einen weiteren Aspekt betrachten?“. Das lenkt weiter."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie signalisiert man Unsicherheit korrekt?",
+    "back": "Mit „Soweit ich weiß“ oder „Ich vermute, dass ...“. So vermeidet man falsche Behauptungen."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie korrigiert man sich selbst im Gespräch?",
+    "back": "Mit „Ich muss mich korrigieren: ...“. Eine kurze Selbstkorrektur wirkt souverän."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie zeigt man aktives Zuhören im Gespräch?",
+    "back": "Mit Nachfragen wie „Könnten Sie das an einem Beispiel erläutern?“ und mit Anknüpfungen an das Gesagte. So wird Interesse am Partner sichtbar."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie reagiert man auf eine Übertreibung des Partners?",
+    "back": "Mit Differenzierung: „Das trifft nicht ganz zu, denn ...“. Man korrigiert, ohne zu beleidigen."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie lädt man einen schweigenden Partner ein?",
+    "back": "Mit „Mich würde Ihre Sicht interessieren“ oder „Was meinen Sie dazu?“. Das fördert die Interaktion."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Was heißt „Mit Verlaub“?",
+    "back": "Eine gehobene Höflichkeitsformel vor einer abweichenden Meinung. Sie kündigt einen respektvollen Widerspruch an."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie drückt man ein Gedankenexperiment aus?",
+    "back": "Mit „Angenommen, ...“ oder „Stellen wir uns vor, ...“ plus Konjunktiv II. Das zeigt Folgen auf."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie gewichtet man Argumente sprachlich?",
+    "back": "Mit „Am schwersten wiegt ...“, „Entscheidend ist ...“, „Weniger ins Gewicht fällt ...“. So zeigt man Ordnung im Denken."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie behandelt man einen unwichtigen Fehler des Partners?",
+    "back": "Man übergeht ihn und bleibt beim Thema. Nebensachen stören den Gesprächsfluss."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Welche Funktion hat die Wendung „Man könnte einwenden, dass ...“?",
+    "back": "Man nimmt ein Gegenargument vorweg und entkräftet es anschließend. Das stärkt die eigene Position."
+  },
+  {
+    "domain": "sprechen_diskussion",
+    "front": "Wie bleibt man bei einer zugewiesenen Rolle?",
+    "back": "Man vertritt die vorgegebene Position konsequent mit Argumenten. Die Rolle abzulehnen verfehlt die Aufgabe."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wofür steht der Konjunktiv I?",
+    "back": "Vor allem für die indirekte Rede, also die Wiedergabe fremder Aussagen."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wofür steht der Konjunktiv II?",
+    "back": "Für Irreales, Wünsche, höfliche Bitten und Vermutungen sowie als Ersatzform in der indirekten Rede."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie lautet Konjunktiv I von „sein“, er/sie/es?",
+    "back": "sei"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie lautet Konjunktiv I von „haben“, er/sie/es?",
+    "back": "habe"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie bildet man Konjunktiv I der Vergangenheit?",
+    "back": "Mit „sei“ oder „habe“ plus Partizip II, zum Beispiel „er sei gekommen“, „sie habe gesagt“."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wann weicht man vom Konjunktiv I auf den Konjunktiv II aus?",
+    "back": "Wenn der Konjunktiv I mit dem Indikativ gleich klingt, zum Beispiel „sie kommen“ wird „sie kämen“."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie bildet man den irrealen Bedingungssatz der Gegenwart?",
+    "back": "Mit Konjunktiv II im Wenn-Satz und im Hauptsatz, zum Beispiel „Wenn ich Zeit hätte, würde ich helfen.“"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie bildet man den irrealen Bedingungssatz der Vergangenheit?",
+    "back": "Mit „hätte“ oder „wäre“ plus Partizip II, zum Beispiel „Wenn ich gewusst hätte, wäre ich gekommen.“"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Was bedeutet „als ob“ + Konjunktiv II?",
+    "back": "Ein irrealer Vergleich: Etwas wird so dargestellt, als sei es wahr, ist es aber nicht."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie bildet man den Konjunktiv II der starken Verben?",
+    "back": "Vom Präteritumstamm mit Umlaut und Endung, zum Beispiel „ging“ wird „ginge“, „warf“ wird „würfe“."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie lautet der Konjunktiv II von „sein“ (ich)?",
+    "back": "wäre"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie lautet der Konjunktiv II von „haben“ (ich)?",
+    "back": "hätte"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie lautet der Konjunktiv II von „werden“ (ich)?",
+    "back": "würde"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie lautet der Konjunktiv II von „können“ (ich)?",
+    "back": "könnte"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Welche Aufgabe hat „würde + Infinitiv“?",
+    "back": "Sie ersetzt unübliche oder mehrdeutige Konjunktiv-II-Formen und dient als umgangssprachliche Standardform."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie bildet man eine höfliche Bitte mit Konjunktiv II?",
+    "back": "Mit „könnte“, „würde“ oder „hätte“, zum Beispiel „Könnten Sie mir bitte helfen?“"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie lautet die indirekte Rede für „Ich bin müde“, sagte Anna?",
+    "back": "Anna sagte, sie sei müde."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie lautet die indirekte Rede für „Wir haben gewonnen“, sagte der Trainer?",
+    "back": "Der Trainer sagte, sie hätten gewonnen."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Welche Pronomen ändern sich in der indirekten Rede?",
+    "back": "Personal- und Possessivpronomen, wenn sich die Sprecherperspektive ändert, zum Beispiel „ich“ wird „er“ oder „sie“."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie leitet man eine indirekte Entscheidungsfrage ein?",
+    "back": "Mit „ob“: „Er fragte, ob ich käme.“"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie leitet man eine indirekte W-Frage ein?",
+    "back": "Mit dem Fragewort: „Sie fragte, wann er komme.“"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie wird eine Aufforderung in der indirekten Rede ausgedrückt?",
+    "back": "Mit „sollen“ im Konjunktiv oder „mögen“: „Er sagte, sie solle warten.“"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Was drückt „Wäre ich doch gesund!“ aus?",
+    "back": "Einen irrealen Wunsch."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie bildet man das Passiv im Konjunktiv II der Gegenwart?",
+    "back": "Mit „würde“ plus Partizip II plus „werden“: „Der Plan würde geprüft werden.“"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie lautet der Konjunktiv II Plusquamperfekt von „kommen“ (er)?",
+    "back": "wäre gekommen"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Wie lautet der Konjunktiv II Plusquamperfekt von „sagen“ (sie)?",
+    "back": "hätte gesagt"
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Was drückt „Das hätte ich wissen müssen“ aus?",
+    "back": "Einen Vorwurf oder Bedauern über eine nicht genutzte Möglichkeit in der Vergangenheit."
+  },
+  {
+    "domain": "grammatik_konjunktiv",
+    "front": "Was ist der Unterschied zwischen „Er sagt, er sei krank“ und „Er sagt, er ist krank“?",
+    "back": "Mit Konjunktiv I wird die Aussage distanziert wiedergegeben; mit Indikativ wird sie als gegeben dargestellt."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wie bildet man das Partizip I?",
+    "back": "Infinitiv plus -d: lesen, lesend; lächeln, lächelnd."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wie bildet man das Partizip II regelmäßiger Verben?",
+    "back": "ge- plus Stamm plus -t: machen, gemacht."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wie bildet man das Partizip II trennbarer Verben?",
+    "back": "Das ge- steht zwischen Präfix und Stamm: einkaufen, eingekauft."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wann steht kein ge- beim Partizip II?",
+    "back": "Bei untrennbaren Präfixen und Verben auf -ieren: verstehen, verstanden; studieren, studiert."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Was drückt das Partizip I als Attribut aus?",
+    "back": "Eine aktive, gleichzeitige Handlung: die schlafenden Kinder."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Was drückt das Partizip II als Attribut meist aus?",
+    "back": "Abgeschlossenheit und oft Passiv: das gelöste Problem."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Was ist ein Gerundiv?",
+    "back": "Die Form zu plus Partizip I (die zu lösende Aufgabe) mit passiver, modaler Bedeutung."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Was bedeutet «die zu prüfenden Unterlagen»?",
+    "back": "Unterlagen, die geprüft werden müssen oder können."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wo steht das erweiterte Partizipialattribut?",
+    "back": "Zwischen Artikel und Nomen, direkt vor dem Bezugswort."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Was ist ein erweitertes Partizipialattribut?",
+    "back": "Ein Partizip mit eigenen Ergänzungen oder Angaben, das vor dem Nomen steht."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wann setzt man Partizipialattribute besonders häufig ein?",
+    "back": "In Fach-, Wissenschafts- und Zeitungstexten, wo Verdichtung gefragt ist."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Welche Endungen bekommen Partizipialattribute?",
+    "back": "Dieselben wie Adjektive, je nach Artikel, Kasus, Genus und Numerus."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Welches Partizip passt bei intransitiven Verben wie wohnen?",
+    "back": "Nur das Partizip I: die wohnenden Menschen."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Welches Partizip passt bei Verben der Zustandsveränderung mit sein?",
+    "back": "Das Partizip II: der eingeschlafene Patient."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wie wandelt man einen Relativsatz in ein Partizipialattribut um?",
+    "back": "Relativpronomen und Hilfsverb weglassen und das Partizip deklinieren."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Was ist eine satzwertige Partizipialkonstruktion?",
+    "back": "Ein Partizip mit Ergänzungen, das einen Nebensatz ersetzt: Dort angekommen, rief er an."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Worauf bezieht sich eine satzwertige Partizipialkonstruktion?",
+    "back": "Meist auf das Subjekt des Hauptsatzes."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wie lautet das Partizip II von «mitnehmen»?",
+    "back": "mitgenommen."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wie wird «anrufen» im Partizip I gebildet?",
+    "back": "anrufend: der anrufende Kunde."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wie lässt sich «der zu erwartende Gewinn» umschreiben?",
+    "back": "Der Gewinn, der erwartet werden kann oder muss."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Was zeigt das Partizip I als Adverbial?",
+    "back": "Die Art und Weise einer Handlung: Sie ging lächelnd weg."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wird ein Partizip als Adverbial dekliniert?",
+    "back": "Nein, es bleibt unverändert."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Wie lautet die Steigerung von «überzeugend»?",
+    "back": "überzeugender, am überzeugendsten."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Welche Stilwirkung hat ein überladenes Partizipialattribut?",
+    "back": "Der Satz wird schwer lesbar; ein Relativsatz ist dann klarer."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Welches Partizip steht in «die vor einem Jahr eröffnete Filiale»?",
+    "back": "Partizip II von eröffnen, mit Vorzeitigkeit."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Was ist der Unterschied zwischen Partizip II und Gerundiv bei «lösen»?",
+    "back": "Gelöst heißt erledigt, zu lösend heißt noch zu erledigen."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Welche Funktion haben Partizipialattribute im Nominalstil?",
+    "back": "Sie verdichten Verbalinhalte vor dem Nomen und machen Texte formeller."
+  },
+  {
+    "domain": "grammatik_partizip",
+    "front": "Welche Bedeutung hat «die zu lösende Aufgabe» im Vergleich zu «die gelöste Aufgabe»?",
+    "back": "Die erste muss noch gelöst werden, die zweite ist bereits erledigt."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalstil für „als“ oder „wenn“ bei Gleichzeitigkeit?",
+    "back": "bei oder beim plus Nomen: „Beim Eintreffen der Gäste“ statt „Als die Gäste eintrafen“."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Was ist Verbalstil?",
+    "back": "Ein Stil, der Handlungen mit Verben und Nebensätzen ausdrückt."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Wo ist Nominalstil typisch?",
+    "back": "In Wissenschaft, Verwaltung, Recht und Pressetexten."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Wie bildet man ein Nomen aus „entwickeln“?",
+    "back": "die Entwicklung (Endung -ung)."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Wie bildet man ein Nomen aus „wirksam“?",
+    "back": "die Wirksamkeit (Endung -keit)."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalstil für „weil“?",
+    "back": "wegen, aufgrund, infolge, dank, angesichts plus Genitiv."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalstil für „obwohl“?",
+    "back": "trotz oder ungeachtet plus Genitiv."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalstil für „damit“ oder „um … zu“?",
+    "back": "zum Zweck, zur plus Nominalisierung, zwecks."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalstil für „wenn/falls“?",
+    "back": "bei, im Falle, unter der Voraussetzung, vorausgesetzt."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalstil für „nachdem“?",
+    "back": "nach plus Dativ."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalstil für „bevor“?",
+    "back": "vor plus Dativ."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalstil für „während“?",
+    "back": "während, bei oder im Verlauf plus Genitiv oder Dativ."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalstil für „indem“?",
+    "back": "durch plus nominalisierter Infinitiv oder Nomen."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalstil für „ohne dass“ oder „ohne … zu“?",
+    "back": "ohne plus Nomen: „ohne Zögern“ statt „ohne zu zögern“, „ohne Rücksicht auf …“."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Beispiele für Funktionsverbgefüge?",
+    "back": "eine Entscheidung treffen, zur Verfügung stellen, in Frage stellen, in Kraft treten."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Warum wird der Nominalstil in Texten verwendet?",
+    "back": "Er verdichtet Information, wirkt sachlich und vermeidet lange Nebensatzketten."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nachteil des Nominalstils?",
+    "back": "Er kann abstrakt und schwer lesbar wirken."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Welcher Kasus folgt auf wegen und aufgrund (formell)?",
+    "back": "Genitiv (wegen des Wetters)."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalisierung des Verbs „vergleichen“?",
+    "back": "der Vergleich."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalisierung des Verbs „beschließen“?",
+    "back": "der Beschluss."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Nominalisierung des Adjektivs „möglich“?",
+    "back": "die Möglichkeit."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Welche Endungen bilden häufig Nomen aus Verben?",
+    "back": "-ung, -ion, -ment, -nis und der Verbstamm (der Anstieg)."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Was ist ein Genitivattribut?",
+    "back": "Ein Nomen im Genitiv, das ein anderes Nomen näher bestimmt (die Lösung des Problems)."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Wie macht man aus dem Nominalstil Verbalstil?",
+    "back": "Nomen in Verben zurückverwandeln und passende Konjunktionen und Nebensätze bilden."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Wann ist Nominalstil falsch gewählt?",
+    "back": "Wenn Sätze überladen werden und die Verständlichkeit leidet, besonders in mündlicher Sprache."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Was ist ein Funktionsverb?",
+    "back": "Ein Verb mit abgeschwächter Bedeutung (zum Beispiel bringen, stellen, nehmen) in einem festen Gefüge."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Was bedeutet „zur Folge haben“?",
+    "back": "etwas auslösen, eine Wirkung erzeugen."
+  },
+  {
+    "domain": "grammatik_nominalstil",
+    "front": "Wie lautet der Verbalstil von „zum Schutz der Umwelt“?",
+    "back": "um die Umwelt zu schützen."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wie bildet man das Vorgangspassiv?",
+    "back": "Mit „werden“ in der passenden Form plus Partizip II, z. B. „Der Brief wird geschrieben.“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wie bildet man das Zustandspassiv?",
+    "back": "Mit „sein“ plus Partizip II; es beschreibt das Ergebnis, z. B. „Der Brief ist geschrieben.“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wie lautet das Perfekt Passiv?",
+    "back": "Mit „sein“ plus Partizip II plus „worden“, z. B. „Der Brief ist geschrieben worden.“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wie bildet man das Passiv mit Modalverb im Präsens?",
+    "back": "Modalverb plus Partizip II plus „werden“ im Infinitiv, z. B. „Der Brief muss geschrieben werden.“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Was ist ein unpersönliches Passiv?",
+    "back": "Ein Passiv ohne Subjekt, oft mit Platzhalter „es“, z. B. „Es wird getanzt.“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Nenne drei Passiversatzformen.",
+    "back": "„Man + Aktiv“, „sich lassen + Infinitiv“, „sein + zu + Infinitiv“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wie wird das Agens im Passiv ausgedrückt?",
+    "back": "Mit „von + Dativ“ für Personen oder „durch + Akkusativ“ für Mittel und Ursachen."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Was ist das Bekommen-Passiv?",
+    "back": "Passivform, bei der das Dativobjekt Subjekt wird, z. B. „Er bekommt das Buch geschenkt.“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wo steht das konjugierte Verb im Nebensatz?",
+    "back": "Am Ende des Nebensatzes."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wo steht das konjugierte Verb im Aussagehauptsatz?",
+    "back": "An zweiter Stelle."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Was ist die Satzklammer?",
+    "back": "Das finite Verb an Position 2 und das Partizip oder der Infinitiv am Satzende, mit dem Mittelfeld dazwischen."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Welche Konjunktionen stehen auf Position 0?",
+    "back": "Nebenordnende wie „und“, „aber“, „denn“, „oder“, „sondern“; sie ändern die Verbstellung nicht."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wie lautet die Grundreihenfolge im Mittelfeld?",
+    "back": "Temporal, kausal, modal, lokal (TeKaMoLo)."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Was ist Inversion im Hauptsatz?",
+    "back": "Das Verb steht vor dem Subjekt, wenn ein anderes Satzglied auf Position 1 steht, z. B. „Gestern kam er.“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wann steht „was“ als Relativpronomen?",
+    "back": "Nach „alles“, „nichts“, „etwas“, „das Beste“ und bei Bezug auf einen ganzen Satz."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wie bildet man den Genitiv im Relativsatz?",
+    "back": "Mit „dessen“ (maskulin und neutral) oder „deren“ (feminin und Plural)."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wie bestimmt man Genus und Kasus des Relativpronomens?",
+    "back": "Genus und Numerus kommen vom Bezugswort, der Kasus von der Funktion im Relativsatz."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Was ist ein Relativsatz mit Präposition?",
+    "back": "Ein Relativsatz, in dem die Präposition vor dem Relativpronomen steht, z. B. „das Buch, über das wir sprachen“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wann verwendet man „wo“ im Relativsatz?",
+    "back": "Nach Ortsangaben wie Städtenamen, z. B. „in Berlin, wo ich lebe“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Was ist das Relativpronomen „wer“?",
+    "back": "Ein Pronomen ohne Bezugswort für unbestimmte Personen, z. B. „Wer rastet, der rostet“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wie bildet man Partizip-I-Attribute?",
+    "back": "Infinitiv plus „d“ plus Adjektivendung, z. B. „die singende Frau“; sie drücken Aktivität und Gleichzeitigkeit aus."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wie lautet die Regel für Konjunktiv I im Passiv?",
+    "back": "„werde“ plus Partizip II, z. B. „Er sagte, der Bericht werde überarbeitet.“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Was bedeutet „sein + zu + Infinitiv“?",
+    "back": "Eine passive Möglichkeit oder Notwendigkeit, z. B. „Das ist zu lösen“ = muss oder kann gelöst werden."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Was ist ein Konditionalsatz ohne „wenn“?",
+    "back": "Ein Satz mit Inversion, z. B. „Hätte ich Zeit, käme ich.“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Was ist der Unterschied zwischen „weil“ und „denn“?",
+    "back": "„Weil“ leitet einen Nebensatz mit Endstellung ein, „denn“ verbindet Hauptsätze mit Verb an Position 2."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wie lautet das Relativpronomen im Dativ Plural?",
+    "back": "„Denen“."
+  },
+  {
+    "domain": "grammatik_passiv_satz",
+    "front": "Wozu dient die Ausklammerung im Nachfeld?",
+    "back": "Sie stellt Satzglieder hinter das Satzende, um sie zu betonen oder den Satz verständlicher zu machen."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Konnektoren mit Verb am Ende",
+    "back": "obwohl, weil, da, dass, damit, falls, sofern, indem, während, nachdem, bevor, sobald, solange."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Konnektoren auf Position eins (Verb folgt)",
+    "back": "deshalb, deswegen, darum, daher, trotzdem, dennoch, folglich, somit, allerdings, jedoch."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Konnektoren auf Position null",
+    "back": "und, oder, aber, denn, sondern: Die Wortstellung bleibt unverändert."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "obwohl vs. trotzdem",
+    "back": "obwohl: Nebensatz, Verb am Ende; trotzdem: Hauptsatz, Verb direkt nach trotzdem."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "weil vs. denn",
+    "back": "weil: Nebensatz, Verb am Ende; denn: nebenordnend, Verb in Zweitstellung."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Bedeutung von zumal",
+    "back": "Ein zusätzlicher, verstärkender Grund: Wir bleiben, zumal es regnet."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Bedeutung von es sei denn",
+    "back": "Nennt die Ausnahme, unter der die Aussage nicht gilt."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Bedeutung von geschweige denn",
+    "back": "Verstärkt eine Verneinung: nicht einmal X, geschweige denn Y."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "je ... desto",
+    "back": "Je mehr man übt, desto besser wird man; Komparative in beiden Teilen."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "nicht nur ... sondern auch",
+    "back": "Verbindet zwei gleichrangige Glieder und betont das zweite."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "sowohl ... als auch",
+    "back": "Verbindet zwei Elemente gleichrangig, es bedeutet beides."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "weder ... noch",
+    "back": "Verneinte Aufzählung: Weder A noch B ist der Fall."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "entweder ... oder",
+    "back": "Schließt eine der Möglichkeiten aus, nur eine gilt."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "zwar ... aber",
+    "back": "Räumt etwas ein und leitet danach den Gegensatz ein."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "einerseits ... andererseits",
+    "back": "Stellt zwei Gesichtspunkte einer Sache gegenüber."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Konsekutive Konnektoren",
+    "back": "sodass, folglich, infolgedessen, somit, demnach, daher: drücken eine Folge aus."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Konzessive Konnektoren",
+    "back": "obwohl, obgleich, wenngleich, dennoch, trotzdem, nichtsdestotrotz: drücken einen Gegensatz zur Erwartung aus."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Finale Konnektoren",
+    "back": "damit (verschiedene Subjekte) und um ... zu (gleiches Subjekt): nennen den Zweck."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Modale Konnektoren",
+    "back": "indem (Mittel) und ohne dass / ohne ... zu (Fehlen): beschreiben die Art und Weise."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Temporale Konnektoren",
+    "back": "nachdem, bevor, sobald, solange, seitdem, während, bis, als, wenn."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Gegensatz mit während und wohingegen",
+    "back": "Beide stellen zwei Sachverhalte gegenüber und verlangen das Verb am Ende."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Bedingung ausdrücken",
+    "back": "falls, sofern, wenn, vorausgesetzt dass, es sei denn, andernfalls (Folge bei Nichterfüllung)."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Bedeutung von insofern ... als",
+    "back": "Schränkt die Aussage ein und begründet sie: nur in dem Maß, wie ..."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "anstatt dass / anstatt zu",
+    "back": "Nennt die nicht gewählte Alternative zur tatsächlichen Handlung."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Zusatz und Steigerung",
+    "back": "außerdem, darüber hinaus, zudem, ferner, nicht zuletzt, hinzu kommt."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Verwechslung als und wenn",
+    "back": "als: einmaliges Ereignis in der Vergangenheit; wenn: Wiederholung oder Gegenwart und Zukunft."
+  },
+  {
+    "domain": "konnektoren",
+    "front": "Verwechslung seit und seitdem",
+    "back": "seit: Präposition mit Dativ; seitdem: Konjunktion oder Adverb."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „in Betracht ziehen“?",
+    "back": "Etwas berücksichtigen oder als Möglichkeit prüfen. Verwandt ist „in Erwägung ziehen“."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Welches Verb steht bei „Kritik“?",
+    "back": "Man übt Kritik, an etwas oder jemandem. „Kritik machen“ ist falsch."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was heißt „zur Verfügung stellen“?",
+    "back": "Etwas bereitstellen oder nutzbar machen. Das Nomen trägt die Bedeutung, das Verb ist abgeschwächt."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „Stellung nehmen zu etwas“?",
+    "back": "Sich zu einem Thema äußern und eine Position beziehen. Die Präposition ist „zu“."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „in Kauf nehmen“?",
+    "back": "Einen Nachteil bewusst akzeptieren, um ein Ziel zu erreichen."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was heißt „zur Diskussion stellen“?",
+    "back": "Ein Thema oder einen Vorschlag zur Besprechung vorlegen."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „zum Ausdruck bringen“?",
+    "back": "Etwas deutlich äußern, etwa eine Meinung oder Freude."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Welche Kollokation gehört zu „Einspruch“?",
+    "back": "Man erhebt Einspruch. Ähnlich: Anspruch erheben, Widerspruch einlegen."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Welches Verb passt zu „Maßnahmen“?",
+    "back": "Man ergreift Maßnahmen oder trifft sie. Beides ist üblich."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was heißt „ins Leben rufen“?",
+    "back": "Etwas gründen oder einführen, zum Beispiel eine Initiative."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „unter Druck geraten“?",
+    "back": "In eine Lage kommen, in der man gedrängt oder bedrängt wird."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „in Vergessenheit geraten“?",
+    "back": "Nach und nach nicht mehr erinnert werden."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was heißt „Wert legen auf etwas“?",
+    "back": "Etwas als besonders wichtig ansehen. Die Präposition ist „auf“."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „Rechnung tragen“?",
+    "back": "Einen Umstand angemessen berücksichtigen."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was heißt „Bezug nehmen auf“?",
+    "back": "Sich auf etwas beziehen, ein Standardgefüge im formellen Brief."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „zur Rechenschaft ziehen“?",
+    "back": "Jemanden für sein Handeln verantwortlich machen und Erklärung verlangen."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was heißt „außer Acht lassen“?",
+    "back": "Etwas nicht beachten oder bewusst ignorieren."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „Abstand nehmen von“?",
+    "back": "Auf etwas verzichten, etwa auf eine Absicht."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „Anklang finden“?",
+    "back": "Gut ankommen und Zustimmung ernten."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was heißt „den Ausschlag geben“?",
+    "back": "Bei einer Entscheidung den entscheidenden Einfluss haben."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „in Anspruch nehmen“?",
+    "back": "Etwas nutzen oder beanspruchen, zum Beispiel Hilfe."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was heißt „Konsequenzen ziehen“?",
+    "back": "Aus einem Ereignis Folgerungen für das eigene Handeln ableiten."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Welches Verb steht bei „Verantwortung“?",
+    "back": "Man übernimmt oder trägt Verantwortung. „Verantwortung machen“ ist falsch."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „unter Beweis stellen“?",
+    "back": "Etwas, zum Beispiel Können, durch Taten zeigen."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was heißt „in Gang setzen“?",
+    "back": "Einen Vorgang starten oder auslösen."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was bedeutet „in Aussicht stellen“?",
+    "back": "Etwas für die Zukunft versprechen oder in Aussicht haben lassen."
+  },
+  {
+    "domain": "wortschatz_kollokation",
+    "front": "Was unterscheidet ein Funktionsverbgefüge von einem normalen Verb?",
+    "back": "Es besteht aus Nomen und blassem Verb, das Nomen trägt den Inhalt. Es ist typisch für Schriftsprache und Nominalstil."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Fachkräftemangel“?",
+    "back": "Es gibt nicht genug qualifizierte Beschäftigte für die offenen Stellen."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „demografischer Wandel“?",
+    "back": "Veränderung der Altersstruktur einer Bevölkerung, vor allem Alterung."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was ist ein Tarifvertrag?",
+    "back": "Vereinbarung zwischen Gewerkschaft und Arbeitgebern über Lohn und Arbeitsbedingungen."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Nachhaltigkeit“?",
+    "back": "Ressourcen so zu nutzen, dass sie auch künftig erhalten bleiben."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was versteht man unter „Biodiversität“?",
+    "back": "Die Vielfalt der Arten, Lebensräume und Gene."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was ist ein Treibhausgas?",
+    "back": "Ein Gas wie CO2 oder Methan, das zur Erwärmung der Atmosphäre beiträgt."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Energiewende“?",
+    "back": "Umstellung der Energieversorgung von fossilen auf erneuerbare Quellen."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Kreislaufwirtschaft“?",
+    "back": "Wirtschaftsweise, die Produkte und Rohstoffe möglichst lange nutzt, repariert und recycelt."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was ist Peer-Review?",
+    "back": "Begutachtung einer Arbeit durch unabhängige Fachkollegen vor der Veröffentlichung."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was ist eine Hypothese?",
+    "back": "Eine überprüfbare, aber noch unbewiesene Annahme."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Replikation“ in der Forschung?",
+    "back": "Die Wiederholung einer Studie, um ihre Ergebnisse zu überprüfen."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „evidenzbasiert“?",
+    "back": "Auf geprüften wissenschaftlichen Belegen beruhend."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was ist eine Stichprobe?",
+    "back": "Ausgewählter Teil einer Gesamtheit, der für eine Untersuchung befragt oder gemessen wird."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Wissenstransfer“?",
+    "back": "Weitergabe von Forschungsergebnissen in Praxis und Gesellschaft."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was ist ein Praktikum?",
+    "back": "Befristete praktische Tätigkeit zur Einarbeitung in ein Berufsfeld."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was ist eine Probezeit?",
+    "back": "Anfangsphase eines Arbeitsverhältnisses mit verkürzter Kündigungsfrist."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Umschulung“?",
+    "back": "Weiterbildung für einen neuen Beruf."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Arbeitsteilung“?",
+    "back": "Aufteilung von Aufgaben auf verschiedene Personen nach Fähigkeiten."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was ist „Automatisierung“?",
+    "back": "Übernahme von Arbeitsschritten durch Maschinen oder Software."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Work-Life-Balance“?",
+    "back": "Gleichgewicht zwischen Beruf und Privatleben."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Ehrenamt“?",
+    "back": "Freiwillige, meist unbezahlte Tätigkeit für das Gemeinwohl."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Integration“ in der Gesellschaft?",
+    "back": "Eingliederung von Zugewanderten oder Gruppen in das gesellschaftliche Leben."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „soziale Ungleichheit“?",
+    "back": "Ungleiche Verteilung von Einkommen, Bildung und Chancen."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was ist „Gentrifizierung“?",
+    "back": "Aufwertung eines Viertels, bei der Bewohner mit geringem Einkommen verdrängt werden."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was ist ein „Ballungsraum“?",
+    "back": "Eine dicht besiedelte, wirtschaftsstarke Region."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was bedeutet „Altersarmut“?",
+    "back": "Ein zu niedriges Einkommen im Ruhestand."
+  },
+  {
+    "domain": "wortschatz_themen",
+    "front": "Was ist eine invasive Art?",
+    "back": "Eine eingeschleppte Art, die heimische Arten verdrängt."
+  }
+]
